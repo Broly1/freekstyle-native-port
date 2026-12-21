@@ -18,6 +18,20 @@ go in `game/`, which git ignores.
 > are distributed: the game is built on your machine from a disc you own.
 > Please don't open issues with game files or links to them.
 
+### Where to get it
+
+I'm only responsible for what is in this repository:
+**[github.com/Broly1/freekstyle-native-port](https://github.com/Broly1/freekstyle-native-port)**.
+
+- I don't publish ready-made installers, `.exe` files, or anything with game
+  files or game artwork. The scripts here build the port on your own machine
+  from your own disc.
+- Copies uploaded somewhere else, renamed, or bundled into an installer are
+  not made or checked by me, even if they use my name or this README.
+  I can't support them or tell you what's inside them.
+- Forks are welcome under the GPLv3. If you're running a fork, please report
+  its problems to whoever maintains it.
+
 ## Crates
 
 | Crate        | Status  | Purpose |
